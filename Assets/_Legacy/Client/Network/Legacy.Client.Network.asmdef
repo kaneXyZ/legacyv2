@@ -1,0 +1,18 @@
+{
+    "name": "Legacy.Client.Network",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ca7ce0e33f78c58459de98ad3f69b055",
+        "GUID:d2078856c738dc84291105f289c8fcf4",
+        "GUID:5a31d3a1ab9405b469b3c20d5c66701a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

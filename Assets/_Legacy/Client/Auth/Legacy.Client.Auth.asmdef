@@ -1,0 +1,16 @@
+{
+    "name": "Legacy.Client.Auth",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9ac3f3e2f1f2c4446bfea207a798320d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

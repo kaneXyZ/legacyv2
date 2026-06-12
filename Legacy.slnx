@@ -1,0 +1,19 @@
+﻿<Solution>
+  <Project Path="Legacy.Shared.csproj" />
+  <Project Path="Legacy.Client.Network.csproj" />
+  <Project Path="Legacy.Client.Core.csproj" />
+  <Project Path="Legacy.Shared.Items.csproj" />
+  <Project Path="Legacy.Client.Config.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Legacy.Shared.Core.csproj" />
+  <Project Path="Legacy.Shared.Netcode.csproj" />
+  <Project Path="Legacy.Client.Debug.csproj" />
+  <Project Path="Legacy.Client.UI.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Legacy.Shared.Auth.csproj" />
+  <Project Path="Legacy.Client.Items.csproj" />
+  <Project Path="Legacy.Client.Auth.csproj" />
+  <Project Path="Legacy.Editor.DevTools.csproj" />
+  <Project Path="Legacy.Shared.Inventory.csproj" />
+  <Project Path="Legacy.Shared.Console.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+{
+    "name": "Legacy.Client.Items",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ca7ce0e33f78c58459de98ad3f69b055",
+        "GUID:5b8a39b03c811f34fb05cfe8ee44417c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Legacy.Editor.DevTools",
+    "rootNamespace": "",
+    "references": [
+        "GUID:5a31d3a1ab9405b469b3c20d5c66701a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

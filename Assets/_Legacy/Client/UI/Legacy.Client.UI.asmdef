@@ -1,0 +1,24 @@
+{
+    "name": "Legacy.Client.UI",
+    "rootNamespace": "",
+    "references": [
+        "GUID:d2078856c738dc84291105f289c8fcf4",
+        "GUID:ca7ce0e33f78c58459de98ad3f69b055",
+        "GUID:3a1e7e4d0d4694943a953b2c2389164f",
+        "GUID:9ac3f3e2f1f2c4446bfea207a798320d",
+        "GUID:e88ba65628218184a975928242791fe6",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:5a31d3a1ab9405b469b3c20d5c66701a",
+        "GUID:2a0340569ab0e1245a38e0d6c7b2529b",
+        "GUID:4a5eb401fa1f5e745b9bdd1b447ed698"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

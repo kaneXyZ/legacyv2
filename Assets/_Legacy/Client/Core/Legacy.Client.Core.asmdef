@@ -1,0 +1,19 @@
+{
+    "name": "Legacy.Client.Core",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ae4b1301b3a6ed143b791405f5645919",
+        "GUID:9ac3f3e2f1f2c4446bfea207a798320d",
+        "GUID:5b8a39b03c811f34fb05cfe8ee44417c",
+        "GUID:e88ba65628218184a975928242791fe6"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

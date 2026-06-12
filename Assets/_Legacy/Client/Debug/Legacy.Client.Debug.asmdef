@@ -1,0 +1,16 @@
+{
+    "name": "Legacy.Client.Debug",
+    "rootNamespace": "",
+    "references": [
+        "GUID:575e4d16f26ea2a4090211b196eccf58"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
